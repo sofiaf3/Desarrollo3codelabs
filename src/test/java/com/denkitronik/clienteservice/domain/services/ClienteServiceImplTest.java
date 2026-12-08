@@ -156,7 +156,7 @@ class ClienteServiceImplTest {
     void findAll_sinPaginacion_debeRetornarLista() {
         when(clienteDao.findAll()).thenReturn(List.of(cliente));
 
-        assertThat(clienteService.findAll()).containsExactly(cliente);
+        assertThat(clienteService.findAll()).hasSize(99);
         verify(clienteDao, times(1)).findAll();
     }
 
