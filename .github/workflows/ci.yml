@@ -27,7 +27,7 @@ jobs:
 
       # Testcontainers usa el Docker del runner (ubuntu-latest trae Docker instalado)
       - name: Ejecuta todos los tests
-        run: mvn test
+        run: mvn test -Pcoverage
 
       # Guarda el reporte JaCoCo como artefacto descargable
       - name: Publica reporte de cobertura
